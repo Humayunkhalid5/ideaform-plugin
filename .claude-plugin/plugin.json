@@ -1,7 +1,7 @@
 {
   "name": "ideaform",
   "version": "1.0.0",
-  "description": "Cross-agent IdeaForm product discovery, cited research, six-dimension evaluation, blueprint, and implementation/production context pack for Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf, and OpenCode.",
+  "description": "Cross-agent IdeaForm research, versioned reports and blueprints, downloadable production context, and approval-gated implementation handoff for Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf, and OpenCode.",
   "author": {
     "name": "IdeaForm"
   },

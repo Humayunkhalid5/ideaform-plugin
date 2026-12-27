@@ -8,13 +8,12 @@ alwaysApply: false
 
 For IdeaForm analysis and blueprint requests, follow [`skills/ideaform/SKILL.md`](../../skills/ideaform/SKILL.md) and [`skills/ideaform/references/rubric.md`](../../skills/ideaform/references/rubric.md). Match the linked IdeaForm product's workflow; do not treat the task as generic extraction or app-code generation:
 
-1. Preserve the user's original idea; distinguish its facts, assumptions, unknowns and suggested requirements.
-2. Research from the project's actual requirements and cite relevant sources and evidence IDs.
-3. Evaluate technical feasibility, market opportunity, competition, business model, resource requirements and execution complexity from 0-100, with confidence.
-4. Include risks, Devil's Advocate, evidenced competitors, a business model and one consolidated improvement plan.
-5. Re-evaluate and compare idea versions with a reason for each score change; preserve user-confirmed requirements and intent.
-6. Produce the PRD, product/UI-UX design, technical architecture, database schema, API specification and roadmap. Add a local launch plan only when the idea and user-provided location call for one.
-7. Create a linked production context pack under `./<project-slug>/product-context/` covering requirements, research, decisions, UX, architecture, data/API, security/privacy, tests/release gates, operations, roadmap and a copy-ready next-agent handoff.
-8. Verify traceability and consistency, identify unresolved decisions or release blockers, and export only when requested. Do not claim the context pack is implemented, compliant, secure, or deployed.
+1. **Understand:** Preserve the original idea and produce prioritized, testable requirements; mark assumptions and unknowns.
+2. **Research:** Gather requirement-focused evidence, track source provenance, run evidence-coverage checks, and perform relevant location research.
+3. **Evaluate and improve:** Score all six dimensions from 0-100 with confidence; include risks, Devil's Advocate, competitors supported by evidence, business model, consolidated improvements, and version comparisons.
+4. **Blueprint:** Produce the detailed PRD, `UI_UX_DESIGN.md`, technical architecture, database schema, API specification, roadmap, and Mermaid user-flow, architecture, and ERD files.
+5. **Orchestrate and create files:** Create all reports/context files under `./<project-slug>/current/`, maintain the run log and version snapshots, and update durable `PROJECT_CONTEXT.md`.
+6. **Guided production handoff and export:** Add location-specific rental/incubator/launch research only when relevant and location is user-provided; finalize production context and go-live gates, create and validate a versioned ZIP under `exports/`, then ask approval to implement that exact version. A yes approves implementation only; edits require updated files and renewed approval, and live deployment requires separate explicit approval.
 
-Do not invent evidence, user details, scores, or integration behavior. If live research is unavailable, mark claims as unverified and explain what remains to research. Do not create a source-code project unless the user separately requests implementation.
+Do not invent evidence, user details, scores, or integration behavior. If live research is unavailable, mark claims as unverified and explain what remains to research. Wait for the user's explicit yes to implement the exact reviewed version; a yes does not authorize live deployment.
+Use research and file-based traceability instead of claiming NLP, embeddings, semantic/vector search, or RAG capabilities.
