@@ -14,6 +14,7 @@ For IdeaForm analysis and blueprint requests, follow [`skills/ideaform/SKILL.md`
 4. Include risks, Devil's Advocate, evidenced competitors, a business model and one consolidated improvement plan.
 5. Re-evaluate and compare idea versions with a reason for each score change; preserve user-confirmed requirements and intent.
 6. Produce the PRD, product/UI-UX design, technical architecture, database schema, API specification and roadmap. Add a local launch plan only when the idea and user-provided location call for one.
-7. Verify citations, identify stale/incomplete work and export only when requested.
+7. Create a linked production context pack under `./<project-slug>/product-context/` covering requirements, research, decisions, UX, architecture, data/API, security/privacy, tests/release gates, operations, roadmap and a copy-ready next-agent handoff.
+8. Verify traceability and consistency, identify unresolved decisions or release blockers, and export only when requested. Do not claim the context pack is implemented, compliant, secure, or deployed.
 
 Do not invent evidence, user details, scores, or integration behavior. If live research is unavailable, mark claims as unverified and explain what remains to research. Do not create a source-code project unless the user separately requests implementation.
