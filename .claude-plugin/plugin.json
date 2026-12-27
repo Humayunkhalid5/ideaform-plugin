@@ -1,15 +1,18 @@
 {
   "name": "ideaform",
   "version": "1.0.0",
-  "description": "Cross-agent IdeaForm autonomous product evaluator and MVP builder for Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf, and OpenCode.",
+  "description": "Cross-agent IdeaForm product understanding, cited research, six-dimension evaluation, improvement loop, and blueprint workflow for Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf, and OpenCode.",
   "author": {
     "name": "IdeaForm"
   },
   "keywords": [
     "ideaform",
     "agent-skills",
-    "mvp",
+    "blueprint",
     "product-evaluation",
+    "product-discovery",
+    "market-research",
+    "idea-improvement",
     "claude",
     "cursor",
     "codex"
